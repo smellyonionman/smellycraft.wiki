@@ -41,3 +41,10 @@ When finished, use the *Pranks* menu to start the fun!  You can also specify a d
 - dmoralizer.use *Open the GUI*
 - dmoralizer.boring *Immune to being pranked*  
 Coming soon: Updater, more commands
+
+### Contributing
+Clone this repository, and include your prank script in the /pranks/ directory.  Then, submit a *Pull Request* and your prank will be included.  
+If you can not or do not know how to use Git, head over to https://smellycraft.com/discord and contact Smelly.
+
+### Download
+[Download dMoralizer](https://raw.githubusercontent.com/smellyonionman/smellycraft/master/sc_dmoralizer.dsc)
