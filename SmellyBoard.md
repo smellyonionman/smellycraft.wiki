@@ -26,3 +26,6 @@ Increasing the frequency will also slow the sidebar's update rate to an equal nu
 - **Playtime** - shows for how long you have been logged in
 - **Item** - counts how many of a particular item you are carrying
 - **Job** - requires Jobs.  Shows XP and Level for a specified job
+
+### Download
+SmellyBoard is undergoing a large upgrade to allow better extendability.  It will return before 2020.
