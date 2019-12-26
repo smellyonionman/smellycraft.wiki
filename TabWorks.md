@@ -16,8 +16,7 @@ You can name the files and scripts whatever you like, as long as the file contai
 Each icon has several properties you can define:
 - `Permissions` - A list of existing permission nodes.  Having just one is enough to see the icon.
 - `Icon`, `Display`, `Lore` - Controls how the icon is presented within the Tab.
-- `Title` - Multiline.  Display each line in the GUI title when clicked.
-- `Feedback` - Multiline.  Displays as either Global Chat or Actionbar text.
+- `Message` - Multiline.  Displays in title of GUI when `stay=true`.
 - `PCommand` - A Bukkit command issued by the user.
 - `SCommand` - A Bukkit command isseued by the server.  Use `%p` for player's name.
 - `Glow` - **Advanced** - A Denizenscript tag which enchants the icon, if true.  If unsure, set to `false`.
