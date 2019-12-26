@@ -21,13 +21,13 @@ Your music discs will need to be registered as [Item Scripts](https://one.denize
     type: item
     debug: false
     display name: "<&a>Pokemon"
-    material: i@music_disc_chirp[**nbt=smellytunes/TVThemes/Pokemon.mid**;flags=HIDE_POTION_EFFECTS]
+    material: i@music_disc_chirp[nbt=smellytunes/TVThemes/Pokemon.mid;flags=HIDE_POTION_EFFECTS]
     lore:
     - <&9>Television
 ```
-Only the portion shown in bold will affect how your disc is treated.  *You could even give them recipes.*  
+Only the **NBT Key** will affect how your disc is treated.  *You could even give them recipes.*  
 It is important to note that `smellytunes` is the NBT key, and `TVThemes/Pokemon.mid` is its value.  
-Do not confuse the key and its value as one file path, it merely resembles one.  
+Do not confuse the key and its value as one file path, they merely resemble one.  
 The filename is inferred starting from the path specified in your `/plugins/Smellycraft/smellytunes.yml` config file.
 
 ### Download
