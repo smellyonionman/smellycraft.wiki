@@ -1,4 +1,4 @@
-With SmellyTunes, your players can use MIDI files **just like any other** Music disc.  
+With SmellyTunes, your players can use MIDI files **just like any other** music disc.  
 No caveats!  As long as your music disc has the correct NBT data, it'll work like a charm.  
 Some options are provided to spice things up a little, such as volume-by-redstone-power.  
 I have a strong feeling this will be my most enjoyed plugin, and I certainly hope you do!
