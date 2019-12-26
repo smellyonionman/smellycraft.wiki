@@ -7,7 +7,7 @@ I have a strong feeling this will be my most enjoyed plugin, and I certainly hop
 
 ### Commands:
 - `/smellytunes reload` - re-read the config file and reload scripts.
-- `/smellytunes update (enable|disable)` - check for updates or toggle hourly checks
+- `/smellytunes update` - check for updates
 - `/smellytunes enable` - set frequency of display updates
 - `/smellytunes disable` - set maximum number of HUDs rendered per player
 ### Permissions:
