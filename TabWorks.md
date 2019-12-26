@@ -40,3 +40,6 @@ Using `/tabworks <tab>` will open the menu to the specified Tab.
 Finally, `/tabworks <tab> <icon>` will automatically run an icon from a tab.
 Permitted users can run `/tabworks reload` to assume any changes made to configs.
 Commands have not been aliased to guarantee compatibility, you will have to add your own aliases.
+
+### Download
+[Get TabWorks](https://raw.githubusercontent.com/smellyonionman/smellycraft/master/sc_tabWorks.dsc)
