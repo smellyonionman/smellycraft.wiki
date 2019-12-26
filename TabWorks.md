@@ -24,7 +24,7 @@ Each icon has several properties you can define:
 - `Stay` - Whether or not the menu remains open after a click.  Defaults to `true` if not specified.
 
 The only **required keys** are `Icon`, `Display`, and `Lore`.  
-**Denizen tags** can be used in `Lore`, `Display`, `Feedback`, and `Title`.  
+**Denizen tags** can be used in `Lore`, `Display`, `Message`, `Pcommand`, and `Scommand`.  
 You can add **silent** as a final argument to any `pcommand` or `scommand` to suppress output.
 
 ### Permissions
