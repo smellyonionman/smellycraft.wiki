@@ -25,7 +25,7 @@ Your music discs will need to be registered as [Item Scripts](https://one.denize
     lore:
     - <&9>Television
 ```
-Only the portion shown in bold will affect how your disc is treated by SmellyTunes.  You could even give them recipes.  
+Only the portion shown in bold will affect how your disc is treated.  *You could even give them recipes.*  
 It is important to note that `smellytunes` is the NBT key, and `TVThemes/Pokemon.mid` is its value.  
 Do not confuse the key and its value as one file path, it merely resembles one.  
 The filename is inferred starting from the path specified in your `/plugins/Smellycraft/smellytunes.yml` config file.
