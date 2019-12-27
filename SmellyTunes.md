@@ -3,7 +3,9 @@ No caveats!  As long as your music disc has the correct NBT data, it'll work lik
 Some options are provided to spice things up a little, such as volume-by-redstone-power.  
 I have a strong feeling this will be my most enjoyed plugin, and I certainly hope you do!
 
-*SmellyTunes is in late Beta and may have unexpected results.  Please inform me with a ticket!*
+**This is a scripted plugin and requires installation of [Denizen](https://ci.citizensnpcs.co/job/Denizen_Developmental/) and [Citizens 2](https://ci.citizensnpcs.co/job/Citizens2/).**  
+*Make sure you have also installed the required* [Common Files](https://github.com/smellyonionman/smellycraft/blob/master/sc_common.dsc).  
+You will also need to write a small amount of markup for each music disc, as shown below.
 
 ### Commands:
 - `/smellytunes reload` - re-read the config file and reload scripts.
@@ -18,6 +20,7 @@ I have a strong feeling this will be my most enjoyed plugin, and I certainly hop
 ### Music Discs
 Your music discs will need to be registered as [Item Scripts](https://one.denizenscript.com/denizen/lngs/item%20script) in the following format:
 ```
+any_unique_name:
     type: item
     debug: false
     display name: "<&a>Pokemon"
@@ -25,6 +28,7 @@ Your music discs will need to be registered as [Item Scripts](https://one.denize
     lore:
     - <&9>Television
 ```
+You may place as many of these blocks in one file as you like.  
 Only the **NBT Key** will affect how your disc is treated.  *You could even give them recipes.*  
 It is important to note that `smellytunes` is the NBT key, and `TVThemes/Pokemon.mid` is its value.  
 Do not confuse the key and its value as one file path, they merely resemble one.  
