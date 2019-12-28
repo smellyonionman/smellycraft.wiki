@@ -15,3 +15,6 @@ The menu is accessed in game with **/res menu** while administrative functions a
 The GUI will initialize on your next reload, and will create an editable file in `/Plugins/Smellycraft/denizence.yml` for you to customize.  
 The script will automatically detect your chosen Selection Tool, but if you have a custom setup just enter the scriptname in place of the material.  
 Permissions are hard-coded to residence.admin for `/denizence reload`.
+
+### Download
+[Get Denizence](https://raw.githubusercontent.com/smellyonionman/smellycraft/master/sc_denizence.dsc)
