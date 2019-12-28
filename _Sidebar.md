@@ -6,6 +6,8 @@
 
 [SmellyBoard](https://github.com/smellyonionman/smellycraft/wiki/SmellyBoard)
 
+[SmellyTunes](https://github.com/smellyonionman/smellycraft/wiki/SmellyTunes)
+
 [SmellyTips](https://github.com/smellyonionman/smellycraft/wiki/SmellyTips)
 
 [TabWorks](https://github.com/smellyonionman/smellycraft/wiki/TabWorks)
