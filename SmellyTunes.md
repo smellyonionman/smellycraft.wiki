@@ -1,5 +1,6 @@
 With SmellyTunes, your players can use MIDI files **just like any other** music disc.  
-No caveats!  As long as your music disc has the correct NBT data, it'll work like a charm.  
+No caveats!  As long as your music disc has the correct NBT data, it'll work like a charm.
+
 Some options are provided to spice things up a little, such as volume-by-redstone-power.  
 I have a strong feeling this will be my most enjoyed plugin, and I certainly hope you do!
 
@@ -29,10 +30,12 @@ any_unique_name:
     - <&9>Television
 ```
 You may place as many of these blocks in one file as you like.  
-Only the **NBT Key** will affect how your disc is treated.  *You could even give them recipes.*  
-It is important to note that `smellytunes` is the NBT key, and `TVThemes/Pokemon.mid` is its value.  
-Do not confuse the key and its value as one file path, they merely resemble one.  
-The filename is inferred starting from the path specified in your `/plugins/Smellycraft/smellytunes.yml` config file.
+Only the **NBT Key** will affect how your disc is treated.  *You could even give them recipes.*
+
+It is important to note that `smellytunes/` is the key, and `TVThemes/Pokemon.mid` is its value.  
+Don't confuse the key and its value as one file path, they merely resemble one.
+
+The filename is then **added to the path** specified as `dir` in your `/plugins/Smellycraft/smellytunes.yml` config file.
 
 ### Download
 [Download SmellyTunes](https://raw.githubusercontent.com/smellyonionman/smellycraft/master/sc_smellytunes.dsc)
