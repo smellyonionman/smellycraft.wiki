@@ -1,3 +1,5 @@
+The following nodes are available for your customization in `/plugins/Smellycraft/smellytunes.yml`.
+
 ```yaml
   settings:
 
