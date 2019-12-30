@@ -9,6 +9,7 @@
 - [Config](https://github.com/smellyonionman/smellycraft/wiki/Smellyboard-Config)
 
 [SmellyTunes](https://github.com/smellyonionman/smellycraft/wiki/SmellyTunes)
+- [Config](https://github.com/smellyonionman/smellycraft/wiki/Smellytunes-Config)
 
 [SmellyTips](https://github.com/smellyonionman/smellycraft/wiki/SmellyTips)
 
