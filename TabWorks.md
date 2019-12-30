@@ -27,6 +27,12 @@ The only **required keys** are `Icon`, `Display`, and `Lore`.
 **Denizen tags** can be used in `Lore`, `Display`, `Message`, `Pcommand`, and `Scommand`.  
 You can add **silent** as a final argument to any `pcommand` or `scommand` to suppress output.
 
+### Commands:
+- `/tabworks reload` - re-read the config file and reload scripts.
+- `/tabworks update` - check for updates
+- `/tabworks save` - immediately save settings to disk
+- `/tabworks` - opens to main menu
+
 ### Permissions
 If an icon's `permission:` key is filled, a player must have that permission in order to see the icon in the menu, or to run its command shortcut.  The corresponding shortcut will also be suppressed from tab completion results until a player may run it.  
 Additionally, there are the following permissions:
