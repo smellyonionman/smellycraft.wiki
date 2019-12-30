@@ -5,7 +5,7 @@ The following nodes are available for your customization in `/plugins/Smellycraf
     rows: 2
 
     # Item with which to fill the divider slots
-    divider: iron_bars
+    divider: vine
 
     # Default tab to display when no args specified
     default: options
@@ -22,9 +22,6 @@ The following nodes are available for your customization in `/plugins/Smellycraf
     # For display of text in titles of GUI menus
     GUI: sc_common_marquee
 
-    # For checking updates.  If you fork this script you should also fork the updater.
-    updater: sc_common_update
-
   # Custom permission nodes
   permissions:
     admin: tabworks.admin
@@ -33,14 +30,12 @@ The following nodes are available for your customization in `/plugins/Smellycraf
   # These are localizable messages displayed to the user via global chat or actionbar.
   # The bundled narrator displays one line at a time in actionbar mode, and as a sentence in global chat.
   messages:
-    prefix: '&9[&2Tab&aWorks&9]'
+    prefix: '&9[&aTab&2Works&9]'
     reload: '&9Plugin has been reloaded.'
-    permission: '&cYou don''t have permission.'
+    description: 'Multidimensional GUI fit for almost any purpose.'
+    missing_common: '&This plugin uses code contained in sc_common.yml.  Visit https://smellycraft.com/d/common for the most recent version.'
+    missing_script: '&9 Script &a[script] &9was not detected. &c Installation not complete. &9An alternative is available in the Common Files.'
     args_i: '&9Unused arguments: &c[args]'
-    missing_script:
-    - '&c Script [script] was not detected.'
-    - '&c Installation not complete.'
-    - '&c Did you install the common files?'
     badmenu:
     - '&cPlease select a choice from the provided list'
     manual_perms:
