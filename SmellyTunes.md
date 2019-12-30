@@ -11,8 +11,10 @@ You will also need to write a small amount of markup for each music disc, as sho
 ### Commands:
 - `/smellytunes reload` - re-read the config file and reload scripts.
 - `/smellytunes update` - check for updates
+- `/smellytunes save` - immediately save settings to disk
 - `/smellytunes enable` - set frequency of display updates
 - `/smellytunes disable` - set maximum number of HUDs rendered per player
+
 ### Permissions:
 - `smellytunes.use` *allows use of custom discs in jukeboxes*
 - `smellytunes.bypass` *allows player to bypass server song limit*
