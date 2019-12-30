@@ -1,6 +1,7 @@
 [Common Files](https://github.com/smellyonionman/smellycraft/wiki/Common-Files)
 
 [Denizence](https://github.com/smellyonionman/smellycraft/wiki/Denizence)
+- [Config](https://github.com/smellyonionman/smellycraft/wiki/Denizence-Config)
 
 [dMoralizer](https://github.com/smellyonionman/smellycraft/wiki/dMoralizer)
 
