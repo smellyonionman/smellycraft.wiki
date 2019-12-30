@@ -144,3 +144,4 @@ The following nodes are available for your customization in `/plugins/Smellycraf
         newrent: '&fClick to rent this property.'
         evict: '&fClick to evict this tenant.'
         editing_zone: '&9Editing Subzone&co &6&o[subzone]'
+```
