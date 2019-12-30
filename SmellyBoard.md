@@ -1,5 +1,6 @@
-Packet-based sidebars provide unlimited HUD items!  Players customize the HUD with a paginated GUI.  
+**Packet-based** sidebars provide unlimited HUD items!  Players customize the HUD with a **paginated GUI**.  
 You can add your own lines in the config using the `custom:` node!  A sample is included.  
+
 Administrators can **reduce lag** by limiting how many lines a player may simultaneously activate.  
 Increasing the frequency will also slow the sidebar's **update rate** to an equal number of seconds.  
 
@@ -7,8 +8,10 @@ Increasing the frequency will also slow the sidebar's **update rate** to an equa
 - `/smellyboard` - open the HUD Selector GUI.
 - `/smellyboard reload` - re-read the config file and reload scripts.
 - `/smellyboard update (enable|disable)` - check for updates or toggle hourly checks
+- `/smellyboard save` - immediately save settings to disk
 - `/smellyboard freq <#>` - set frequency of display updates
 - `/smellyboard max <#>` - set maximum number of HUDs rendered per player
+
 ### Permissions:
 - `smellyboard.use` *allows use of /smellyboard command*
 - `smellyboard.admin` *allows use of /smellyboard reload argument*
