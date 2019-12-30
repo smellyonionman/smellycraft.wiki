@@ -6,6 +6,7 @@
 [dMoralizer](https://github.com/smellyonionman/smellycraft/wiki/dMoralizer)
 
 [SmellyBoard](https://github.com/smellyonionman/smellycraft/wiki/SmellyBoard)
+- [Config](https://github.com/smellyonionman/smellycraft/wiki/Smellyboard-Config)
 
 [SmellyTunes](https://github.com/smellyonionman/smellycraft/wiki/SmellyTunes)
 
